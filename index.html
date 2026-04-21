@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>משפחת אוזן-דמרי | La Famille Uzan-Demri</title>
+  <meta name="description" content="אפליקציית המשפחה של בני דודים יקרים בדרגות שונות - אוזן, דמרי, סרפאטי" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700;900&family=Heebo:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-canvas">
+    <div class="star" style="--x:10%;--y:15%;--s:2px;--d:3s"></div>
+    <div class="star" style="--x:25%;--y:30%;--s:1px;--d:4s"></div>
+    <div class="star" style="--x:60%;--y:10%;--s:3px;--d:2s"></div>
+    <div class="star" style="--x:80%;--y:40%;--s:2px;--d:5s"></div>
+    <div class="star" style="--x:45%;--y:60%;--s:1px;--d:3.5s"></div>
+    <div class="star" style="--x:90%;--y:80%;--s:2px;--d:4s"></div>
+    <div class="star" style="--x:15%;--y:75%;--s:3px;--d:2.5s"></div>
+    <div class="star" style="--x:70%;--y:55%;--s:1px;--d:6s"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-heb">🕊️ אוזן-דמרי</span>
+      <span class="logo-fr">La Famille</span>
+    </div>
+    <div class="nav-links">
+      <a href="#home" class="nav-link active" data-section="home">🏠 בית</a>
+      <a href="#history" class="nav-link" data-section="history">📜 היסטוריה</a>
+      <a href="#tree" class="nav-link" data-section="tree">🌳 עץ משפחה</a>
+      <a href="#gallery" class="nav-link" data-section="gallery">📸 גלריה</a>
+      <a href="#map" class="nav-link" data-section="map">🌍 מפה</a>
+      <a href="#reunion" class="nav-link" data-section="reunion">🎉 כינוס 2026</a>
+    </div>
+    <div class="nav-toggle" id="navToggle">☰</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-badge">🇮🇱 🇫🇷 🇦🇺 🇺🇸</div>
+      <h1 class="hero-title">
+        <span class="title-heb">בני דודים יקרים</span>
+        <span class="title-arabic">بدرجات شونوت</span>
+        <span class="title-fr">La Famille Uzan · Demri · Sarfati</span>
+      </h1>
+      <p class="hero-subtitle">מספרד דרך אלג'יריה ותוניסיה — עד ישראל, צרפת ואוסטרליה</p>
+      <p class="hero-subtitle-fr">D'Espagne, via l'Algérie et la Tunisie — jusqu'en Israël, France et Australie</p>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-num" data-target="60">0</span>
+          <span class="stat-label">בני משפחה</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="5">0</span>
+          <span class="stat-label">מדינות</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="4">0</span>
+          <span class="stat-label">דורות</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="1492">0</span>
+          <span class="stat-label">שנת הגירוש מספרד</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#history" class="btn-primary">גלה את הסיפור שלנו ›</a>
+        <a href="#tree" class="btn-secondary">עץ המשפחה</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator"></div>
+    </div>
+  </section>
+
+  <!-- HISTORY TIMELINE -->
+  <section class="section" id="history">
+    <div class="section-header">
+      <span class="section-tag">HISTOIRE · היסטוריה</span>
+      <h2>מסע של אלף שנה</h2>
+      <p>הדרך הארוכה של משפחת אוזן-דמרי-סרפאטי</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-icon">⚜️</div>
+        <div class="timeline-date">1492</div>
+        <div class="timeline-card">
+          <h3>גירוש ספרד</h3>
+          <p class="timeline-sub">Expulsion d'Espagne</p>
+          <p>המשפחה בחלק מגל היהודים הספרדים שגורשו על ידי המלכה איזבלה. הם נדדו לצפון אפריקה — מרוקו, אלג'יריה, ותוניסיה.</p>
+          <div class="timeline-flag">🇪🇸 → 🌍</div>
+        </div>
+      </div>
+
+      <div class="timeline-item right" data-aos="fade-left">
+        <div class="timeline-icon">🏔️</div>
+        <div class="timeline-date">~1800s</div>
+        <div class="timeline-card">
+          <h3>תבסה, אלג'יריה</h3>
+          <p class="timeline-sub">Tébessa, Algérie</p>
+          <p>המשפחה מתיישבת בתבסה שבמזרח אלג'יריה. כאן נולדת הסבתא <strong>רחל סרפאטי</strong> ובעלה <strong>אלי אוזן</strong> — שורשי הכל.</p>
+          <div class="timeline-names">רחל סרפאטי × אלי אוזן</div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-icon">🕌</div>
+        <div class="timeline-date">~1870</div>
+        <div class="timeline-card">
+          <h3>חוק קרמייה — אזרחות צרפתית</h3>
+          <p class="timeline-sub">Décret Crémieux</p>
+          <p>יהודי אלג'יריה קיבלו אזרחות צרפתית. המשפחה הופכת רשמית לצרפתים — מסמך שחשוב <strong>עד היום</strong> למספר בני משפחה.</p>
+          <div class="timeline-flag">🇩🇿 + 🇫🇷</div>
+        </div>
+      </div>
+
+      <div class="timeline-item right" data-aos="fade-left">
+        <div class="timeline-icon">🍋</div>
+        <div class="timeline-date">~1880–1920</div>
+        <div class="timeline-card">
+          <h3>מוקנין וקאירואן, תוניסיה</h3>
+          <p class="timeline-sub">Moknine & Kairouan, Tunisie</p>
+          <p>הסבא <strong>חליפה אוזן</strong> — ידוע בכינויו "Ahmed Tuil" (הגדול) — ניהל מסעדה מפורסמת בקאירואן. התעורר בכל יום ב-4:30 לבשל.</p>
+          <div class="timeline-names">💡 "הוא ניהל מסעדה — בריק, חומוס, וסופגניות"</div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-icon">⚔️</div>
+        <div class="timeline-date">1914–1945</div>
+        <div class="timeline-card">
+          <h3>מלחמות העולם</h3>
+          <p class="timeline-sub">Guerres Mondiales</p>
+          <p>בן משפחה (אלי/בעל ראשון של בלאנש?) נלחם בצבא הצרפתי בוורדן ב-1914. תמונת אלי בן 1947 — ייתכן שחזר מאינדוצ'ינה.</p>
+          <div class="timeline-flag">🎖️ Légion Étrangère</div>
+        </div>
+      </div>
+
+      <div class="timeline-item right" data-aos="fade-left">
+        <div class="timeline-icon">✈️</div>
+        <div class="timeline-date">1948–1970s</div>
+        <div class="timeline-card">
+          <h3>עלייה לישראל ופריז</h3>
+          <p class="timeline-sub">Aliya & Paris</p>
+          <p>לאחר הקמת המדינה, חלק עלה לישראל (חיפה, נתניה, ירושלים). חלק נשאר בפריז. מאוחר יותר — אוסטרליה, ארה"ב...</p>
+          <div class="timeline-flag">🇮🇱 🇫🇷</div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-icon">📱</div>
+        <div class="timeline-date">2026</div>
+        <div class="timeline-card highlight">
+          <h3>הקבוצה שאיחדה את הכל</h3>
+          <p class="timeline-sub">Le Groupe WhatsApp</p>
+          <p>סטיב יזם קבוצת וואטסאפ שאיחדה 60+ בני משפחה מ-5 מדינות. כולם אומרים: "היינו צריכים לעשות את זה מזמן!"</p>
+          <div class="timeline-names">💬 "Steve tu es un génie mon cousin!"</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAMILY TREE -->
+  <section class="section dark-section" id="tree">
+    <div class="section-header">
+      <span class="section-tag">ARBRE GÉNÉALOGIQUE · עץ משפחה</span>
+      <h2>שורשים וענפים</h2>
+      <p>מחליפה ובלאנש — עד הדור הרביעי</p>
+    </div>
+
+    <div class="tree-container">
+      <!-- Generation 0 - Roots -->
+      <div class="tree-gen">
+        <div class="gen-label">🌱 שורשים · Les Racines</div>
+        <div class="tree-row">
+          <div class="tree-node patriarch" id="node-khalifa">
+            <div class="node-avatar">👴</div>
+            <div class="node-name">חליפה אוזן</div>
+            <div class="node-dates">?–1955</div>
+            <div class="node-info">Khalifa Uzan · קאירואן</div>
+            <div class="node-badge">סבא-רבא</div>
+          </div>
+          <div class="tree-connector">×</div>
+          <div class="tree-node matriarch" id="node-blanche">
+            <div class="node-avatar">👵</div>
+            <div class="node-name">בלאנש דמרי</div>
+            <div class="node-dates">?–1977</div>
+            <div class="node-info">Blanche Demri · תבסה</div>
+            <div class="node-badge">סבתא-רבא</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tree-branch-line"></div>
+
+      <!-- Generation 1 - Children of Khalifa -->
+      <div class="tree-gen">
+        <div class="gen-label">👨‍👩‍👧‍👦 ילדי חליפה ובלאנש · Enfants de Khalifa</div>
+        <div class="tree-row gen1">
+          <div class="tree-node" data-info="ג'וזף אוזן - 600 איש הגיעו להלוויה שלו. עזר לכולם">
+            <div class="node-avatar">👴</div>
+            <div class="node-name">ג'וזף (יוסף)</div>
+            <div class="node-info">Joseph Uzan</div>
+          </div>
+          <div class="tree-node" data-info="ראול אוזן - בן של חליפה. שמר מסמכי אזרחות לסרג'">
+            <div class="node-avatar">👴</div>
+            <div class="node-name">ראול</div>
+            <div class="node-info">Raoul Uzan</div>
+          </div>
+          <div class="tree-node" data-info="רשל - אמא של מירי, ריקי, דינה, איציק ועוד">
+            <div class="node-avatar">👵</div>
+            <div class="node-name">רשל (רחל)</div>
+            <div class="node-info">Rachel Uzan</div>
+          </div>
+          <div class="tree-node" data-info="ג'רמן = אורלי - אמא של הילה וספיר">
+            <div class="node-avatar">👵</div>
+            <div class="node-name">ג'רמן</div>
+            <div class="node-info">Germaine / Orly</div>
+          </div>
+          <div class="tree-node" data-info="ז'ולייט - אמא של גילה ויוסי">
+            <div class="node-avatar">👵</div>
+            <div class="node-name">ז'ולייט</div>
+            <div class="node-info">Juliette Uzan</div>
+          </div>
+          <div class="tree-node" data-info="הנרי - אחד הדודים הגדולים">
+            <div class="node-avatar">👴</div>
+            <div class="node-name">הנרי</div>
+            <div class="node-info">Henri Uzan</div>
+          </div>
+          <div class="tree-node" data-info="רובר - חיקה קריינים ברדיו, אהוב על כולם">
+            <div class="node-avatar">👴</div>
+            <div class="node-name">רובר</div>
+            <div class="node-info">Robert Uzan</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tree-branch-line"></div>
+
+      <!-- Generation 2 - Selected cousins -->
+      <div class="tree-gen">
+        <div class="gen-label">👶 הדור הנוכחי · La Génération Actuelle</div>
+        <div class="tree-row gen2">
+          <div class="tree-node cousin active-member" data-info="סטיב יזם את הצ'אט! 'Steve tu es un génie'">
+            <div class="node-avatar">😎</div>
+            <div class="node-name">סטיב</div>
+            <div class="node-info">Steve · ישראל</div>
+            <div class="node-badge pulse">🌟 מייסד</div>
+          </div>
+          <div class="tree-node cousin active-member" data-info="מירי - בת של רשל, חיפה/נתניה">
+            <div class="node-avatar">👩</div>
+            <div class="node-name">מירי</div>
+            <div class="node-info">Miri · ישראל</div>
+          </div>
+          <div class="tree-node cousin active-member" data-info="ריקי - 'Aunty' הידועה, זוכרת הכל">
+            <div class="node-avatar">👩</div>
+            <div class="node-name">ריקי</div>
+            <div class="node-info">Ricki · ישראל</div>
+          </div>
+          <div class="tree-node cousin active-member" data-info="סרג' - בן ראול, חקר שורשים בתוניסיה ב-1995">
+            <div class="node-avatar">👨</div>
+            <div class="node-name">סרג'</div>
+            <div class="node-info">Serge · פריז 🇫🇷</div>
+          </div>
+          <div class="tree-node cousin active-member" data-info="איב-ויקטור - צרפת, נמצא בתמונה עם עניבת פרפר אדומה">
+            <div class="node-avatar">👨</div>
+            <div class="node-name">איב-ויקטור</div>
+            <div class="node-info">Yves-Victor · צרפת 🇫🇷</div>
+          </div>
+          <div class="tree-node cousin active-member" data-info="ג'ו-לוק - קוסטה ריקה? לא, הוא רק ביקר שם 😄">
+            <div class="node-avatar">👨</div>
+            <div class="node-name">ז'ן-לוק</div>
+            <div class="node-info">Jean-Luc · פריז 🇫🇷</div>
+          </div>
+          <div class="tree-node cousin active-member" data-info="אורן וייס - ממש אתה! אוסטרליה 🦘. 'דומה לצפריר'">
+            <div class="node-avatar">🧔</div>
+            <div class="node-name">אורן</div>
+            <div class="node-info">Oren · אוסטרליה 🇦🇺</div>
+            <div class="node-badge">אתה כאן!</div>
+          </div>
+          <div class="tree-node cousin active-member" data-info="גילה - בת ז'ולייט, אמא של מעיין">
+            <div class="node-avatar">👩</div>
+            <div class="node-name">גילה</div>
+            <div class="node-info">Gila · ישראל</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tree-legend">
+        <div class="legend-item"><span class="legend-dot patriarch-dot"></span> גברים מהדור הראשון</div>
+        <div class="legend-item"><span class="legend-dot matriarch-dot"></span> נשים מהדור הראשון</div>
+        <div class="legend-item"><span class="legend-dot cousin-dot"></span> בני דודים פעילים</div>
+        <p class="tree-note">💡 לחץ על כל קופסה לפרטים נוספים</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section" id="gallery">
+    <div class="section-header">
+      <span class="section-tag">GALERIE · גלריה</span>
+      <h2>רגעים של המשפחה</h2>
+      <p>תמונות היסטוריות ומודרניות מהקבוצה</p>
+    </div>
+
+    <div class="gallery-filters">
+      <button class="filter-btn active" data-filter="all">הכל</button>
+      <button class="filter-btn" data-filter="historic">היסטורי 📜</button>
+      <button class="filter-btn" data-filter="family">משפחה 👨‍👩‍👧‍👦</button>
+      <button class="filter-btn" data-filter="events">אירועים 🎉</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- Will be populated by JS -->
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <div class="lightbox-overlay" id="lightboxOverlay"></div>
+      <div class="lightbox-content">
+        <button class="lightbox-close" id="lightboxClose">✕</button>
+        <button class="lightbox-prev" id="lightboxPrev">‹</button>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+        <button class="lightbox-next" id="lightboxNext">›</button>
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORLD MAP -->
+  <section class="section dark-section" id="map">
+    <div class="section-header">
+      <span class="section-tag">CARTE DU MONDE · מפת העולם</span>
+      <h2>המשפחה בעולם</h2>
+      <p>פיזור 60+ בני משפחה ב-5 מדינות</p>
+    </div>
+
+    <div class="world-map-container">
+      <div class="world-map" id="worldMap">
+        <!-- SVG Map -->
+        <svg viewBox="0 0 1000 500" class="map-svg" xmlns="http://www.w3.org/2000/svg">
+          <!-- Simple world outline -->
+          <rect width="1000" height="500" fill="none"/>
+          <!-- Simplified continents as paths -->
+          <!-- Europe -->
+          <ellipse cx="530" cy="140" rx="80" ry="55" fill="#1a3a2a" stroke="#2d6a4f" stroke-width="1.5" opacity="0.8"/>
+          <!-- Africa -->
+          <ellipse cx="530" cy="280" rx="70" ry="90" fill="#1a3a2a" stroke="#2d6a4f" stroke-width="1.5" opacity="0.8"/>
+          <!-- Middle East / Asia -->
+          <ellipse cx="640" cy="170" rx="120" ry="60" fill="#1a3a2a" stroke="#2d6a4f" stroke-width="1.5" opacity="0.8"/>
+          <!-- Americas -->
+          <ellipse cx="230" cy="220" rx="90" ry="130" fill="#1a3a2a" stroke="#2d6a4f" stroke-width="1.5" opacity="0.8"/>
+          <!-- Australia -->
+          <ellipse cx="820" cy="340" rx="60" ry="40" fill="#1a3a2a" stroke="#2d6a4f" stroke-width="1.5" opacity="0.8"/>
+
+          <!-- Location Pins -->
+          <!-- Israel -->
+          <g class="map-pin" data-country="israel" transform="translate(610, 175)">
+            <circle r="18" fill="#d4af37" opacity="0.3" class="pin-pulse"/>
+            <circle r="10" fill="#d4af37"/>
+            <text y="4" text-anchor="middle" font-size="12">🇮🇱</text>
+          </g>
+          <!-- France -->
+          <g class="map-pin" data-country="france" transform="translate(510, 130)">
+            <circle r="14" fill="#4169E1" opacity="0.3" class="pin-pulse"/>
+            <circle r="8" fill="#4169E1"/>
+            <text y="4" text-anchor="middle" font-size="10">🇫🇷</text>
+          </g>
+          <!-- Australia -->
+          <g class="map-pin" data-country="australia" transform="translate(820, 345)">
+            <circle r="12" fill="#ff6b35" opacity="0.3" class="pin-pulse"/>
+            <circle r="7" fill="#ff6b35"/>
+            <text y="3" text-anchor="middle" font-size="9">🇦🇺</text>
+          </g>
+          <!-- USA -->
+          <g class="map-pin" data-country="usa" transform="translate(200, 190)">
+            <circle r="12" fill="#8b4513" opacity="0.3" class="pin-pulse"/>
+            <circle r="7" fill="#8b4513"/>
+            <text y="3" text-anchor="middle" font-size="9">🇺🇸</text>
+          </g>
+          <!-- Tunisia / Algeria roots -->
+          <g class="map-pin" data-country="roots" transform="translate(525, 195)">
+            <circle r="10" fill="#9b59b6" opacity="0.3" class="pin-pulse"/>
+            <circle r="6" fill="#9b59b6"/>
+            <text y="3" text-anchor="middle" font-size="8">🌍</text>
+          </g>
+        </svg>
+
+        <!-- Country Info Cards -->
+        <div class="country-cards">
+          <div class="country-card active" id="card-israel">
+            <div class="cc-flag">🇮🇱</div>
+            <div class="cc-info">
+              <h4>ישראל</h4>
+              <p class="cc-count">~40 בני משפחה</p>
+              <p class="cc-cities">חיפה · נתניה · ירושלים · רעננה · כרמיאל</p>
+            </div>
+          </div>
+          <div class="country-card" id="card-france">
+            <div class="cc-flag">🇫🇷</div>
+            <div class="cc-info">
+              <h4>צרפת · France</h4>
+              <p class="cc-count">~12 בני משפחה</p>
+              <p class="cc-cities">פריז · ליון</p>
+            </div>
+          </div>
+          <div class="country-card" id="card-australia">
+            <div class="cc-flag">🇦🇺</div>
+            <div class="cc-info">
+              <h4>אוסטרליה</h4>
+              <p class="cc-count">~3 בני משפחה</p>
+              <p class="cc-cities">אורן וייס ומשפחתו 🦘</p>
+            </div>
+          </div>
+          <div class="country-card" id="card-usa">
+            <div class="cc-flag">🇺🇸</div>
+            <div class="cc-info">
+              <h4>ארה"ב</h4>
+              <p class="cc-count">~5 בני משפחה</p>
+              <p class="cc-cities">נבאדה · מדינות נוספות</p>
+            </div>
+          </div>
+          <div class="country-card" id="card-roots">
+            <div class="cc-flag">🌍</div>
+            <div class="cc-info">
+              <h4>שורשים · Racines</h4>
+              <p class="cc-count">תוניסיה · אלג'יריה</p>
+              <p class="cc-cities">מוקנין · קאירואן · תבסה</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Migration Route -->
+      <div class="migration-route">
+        <h3>🗺️ מסלול הנדידה · Route de Migration</h3>
+        <div class="route-steps">
+          <div class="route-step">
+            <span class="route-flag">🇪🇸</span>
+            <span class="route-arrow">→</span>
+            <span class="route-text">ספרד 1492</span>
+          </div>
+          <div class="route-step">
+            <span class="route-flag">🇩🇿</span>
+            <span class="route-arrow">→</span>
+            <span class="route-text">אלג'יריה תבסה</span>
+          </div>
+          <div class="route-step">
+            <span class="route-flag">🇹🇳</span>
+            <span class="route-arrow">→</span>
+            <span class="route-text">תוניסיה קאירואן</span>
+          </div>
+          <div class="route-step">
+            <span class="route-flag">🇮🇱</span>
+            <span class="route-arrow">→</span>
+            <span class="route-text">ישראל 1948+</span>
+          </div>
+          <div class="route-step">
+            <span class="route-flag">🌍</span>
+            <span class="route-text">העולם כולו!</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REUNION 2026 -->
+  <section class="section" id="reunion">
+    <div class="section-header">
+      <span class="section-tag">RÉUNION FAMILIALE · כינוס משפחתי</span>
+      <h2>כינוס קיץ 2026 🎉</h2>
+      <p>הגיע הזמן להיפגש! Il est temps de se retrouver!</p>
+    </div>
+
+    <div class="reunion-container">
+      <div class="countdown-card">
+        <h3>⏳ הספירה לאחור · Compte à rebours</h3>
+        <div class="countdown-date">26 יולי 2026</div>
+        <div class="countdown-note">(אחרי ט' באב, לפני חזרה לבית ספר)</div>
+        <div class="countdown-display" id="countdown">
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-days">--</span>
+            <span class="cd-label">ימים</span>
+          </div>
+          <div class="cd-sep">:</div>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-hours">--</span>
+            <span class="cd-label">שעות</span>
+          </div>
+          <div class="cd-sep">:</div>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-mins">--</span>
+            <span class="cd-label">דקות</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reunion-details">
+        <div class="detail-card">
+          <div class="detail-icon">📍</div>
+          <h4>מיקום מוצע</h4>
+          <p>פארק במרכז הארץ — נגיש לצפון, מרכז, ירושלים ודרום</p>
+          <p class="detail-fr">Un parc central, accessible à tous</p>
+          <div class="detail-status planning">🔄 בתכנון</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">🕰️</div>
+          <h4>תאריך</h4>
+          <p>אחרי 9 באב (26.07.2026) ולפני חזרה לבית ספר</p>
+          <p class="detail-fr">Après le 9 Av, avant la rentrée</p>
+          <div class="detail-status confirmed">✅ מתוכנן</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">🍽️</div>
+          <h4>אוכל</h4>
+          <p>כל אחד מביא לעצמו + שולחנות שתייה משותפים</p>
+          <p class="detail-fr">Chacun apporte sa bouffe</p>
+          <div class="detail-status confirmed">✅ הוחלט</div>
+        </div>
+        <div class="detail-card">
+          <div class="detail-icon">👨‍👩‍👧‍👦</div>
+          <h4>צפי משתתפים</h4>
+          <p>100–200 איש מכל קצות הארץ</p>
+          <p class="detail-fr">100 à 200 personnes</p>
+          <div class="detail-status planning">📊 בהערכה</div>
+        </div>
+      </div>
+
+      <!-- RSVP Section -->
+      <div class="rsvp-section">
+        <h3>✋ מי מגיע? · Qui vient?</h3>
+        <div class="rsvp-counter">
+          <div class="rsvp-num" id="rsvpCount">12</div>
+          <div class="rsvp-text">אישרו השתתפות</div>
+        </div>
+        <button class="btn-rsvp" id="rsvpBtn">אני מגיע! Je viens! 🎉</button>
+        <div class="rsvp-list" id="rsvpList">
+          <span class="rsvp-name">סטיב</span>
+          <span class="rsvp-name">מירי</span>
+          <span class="rsvp-name">ריקי</span>
+          <span class="rsvp-name">גילה</span>
+          <span class="rsvp-name">סרג' 🇫🇷</span>
+          <span class="rsvp-name">איב 🇫🇷</span>
+          <span class="rsvp-name">אלון</span>
+          <span class="rsvp-name">רעות</span>
+          <span class="rsvp-name">עידן</span>
+          <span class="rsvp-name">מעיין</span>
+          <span class="rsvp-name">סיוון</span>
+          <span class="rsvp-name">יאל</span>
+        </div>
+      </div>
+
+      <!-- Fun Facts -->
+      <div class="fun-facts">
+        <h3>💬 ציטוטים מהקבוצה</h3>
+        <div class="quotes-carousel" id="quotesCarousel">
+          <div class="quote active">
+            <p>"Steve tu es un génie mon cousin!"</p>
+            <span>— איב-ויקטור, פריז 🇫🇷</span>
+          </div>
+          <div class="quote">
+            <p>"הקבוצה הזאת נהדרת, היינו צריכים להקים אותה מזמן"</p>
+            <span>— מירי</span>
+          </div>
+          <div class="quote">
+            <p>"C'est super ce groupe on aurait dû le créer il y a longtemps!"</p>
+            <span>— Jean-Luc, Paris</span>
+          </div>
+          <div class="quote">
+            <p>"A nous tous on est aussi fort que La CIA, le Mossad, le FBI et le MI6 😂"</p>
+            <span>— איב, על הזיכרון המשפחתי</span>
+          </div>
+          <div class="quote">
+            <p>"חשבתי יאללה עוד לוביה. אני איש של פריקסה ופקיילה — לא קוסקוס עם חמה 🤣"</p>
+            <span>— סטיב</span>
+          </div>
+          <div class="quote">
+            <p>"ב\"ה עם כל האוזן והדמרי שיש לנו — העץ שורשים הולך לכל הכיוונים!"</p>
+            <span>— סטיב, על מורכבות המשפחה</span>
+          </div>
+        </div>
+        <div class="carousel-dots" id="carouselDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">🕊️ משפחת אוזן-דמרי</div>
+      <p class="footer-tagline">
+        "דבר אחד בטוח — שנולד יהודי שייך לאותו עם. עם ישראל חי וקיים"
+      </p>
+      <p class="footer-tagline-fr">
+        "Ceux qui sont nés Juifs font tous partie du même peuple. Am Israël Haï"
+      </p>
+      <div class="footer-flags">🇮🇱 🇫🇷 🇦🇺 🇺🇸</div>
+      <div class="footer-back">
+        <a href="https://oren-vibe-space.pages.dev/" class="btn-back">← חזרה לכל האפליקציות</a>
+      </div>
+      <p class="footer-credit">נבנה באהבה עבור כינוס 2026 ❤️</p>
+    </div>
+  </footer>
+
+  <!-- Node Info Modal -->
+  <div class="modal" id="nodeModal">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-icon" id="modalIcon"></div>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-text" id="modalText"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
