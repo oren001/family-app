@@ -1,8 +1,32 @@
-/* ═══════════════════════════════
-   FAMILY APP — JAVASCRIPT ENGINE
-   ═══════════════════════════════ */
+/* ═══════════════════════════════════════════════
+   FAMILY APP — JAVASCRIPT ENGINE + FIREBASE LIVE
+   ═══════════════════════════════════════════════ */
 
 'use strict';
+
+// ── FIREBASE CONFIG ──
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.11.0/firebase-app.js";
+import { getDatabase, ref, push, onValue, set, get } from "https://www.gstatic.com/firebasejs/10.11.0/firebase-database.js";
+import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.11.0/firebase-analytics.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCcnpQDPsQptHdZKHupXOZNqNbO1JOD1Ss",
+  authDomain: "general-4686c.firebaseapp.com",
+  databaseURL: "https://general-4686c-default-rtdb.firebaseio.com",
+  projectId: "general-4686c",
+  storageBucket: "general-4686c.firebasestorage.app",
+  messagingSenderId: "810223700186",
+  appId: "1:810223700186:web:11766b1aa58bbc0ad7fde3",
+  measurementId: "G-F6MSDH1LS3"
+};
+
+const firebaseApp = initializeApp(firebaseConfig);
+const db = getDatabase(firebaseApp);
+const analytics = getAnalytics(firebaseApp);
+
+// Firebase refs
+const rsvpRef = ref(db, 'family-reunion-2026/rsvp');
+const visitsRef = ref(db, 'family-reunion-2026/visits');
 
 // ── PHOTO DATA (from WhatsApp export) ──
 const PHOTOS = [
@@ -308,30 +332,50 @@ function initTreeNodes() {
   });
 }
 
-// ── RSVP BUTTON ──
+// ── RSVP — FIREBASE REAL-TIME ──
 function initRSVP() {
   const btn = document.getElementById('rsvpBtn');
   const countEl = document.getElementById('rsvpCount');
   const list = document.getElementById('rsvpList');
-  let hasJoined = false;
+  const storageKey = 'family-rsvp-name';
+  let myName = localStorage.getItem(storageKey);
+
+  // Live listener — updates for ALL users in real time
+  onValue(rsvpRef, (snapshot) => {
+    const data = snapshot.val() || {};
+    const entries = Object.values(data);
+    countEl.textContent = entries.length;
+    list.innerHTML = '';
+    entries.forEach(entry => {
+      const span = document.createElement('span');
+      span.className = 'rsvp-name';
+      span.textContent = entry.flag + ' ' + entry.name;
+      list.appendChild(span);
+    });
+    // If already registered, show confirmed state
+    if (myName) {
+      btn.textContent = '✅ נרשמת! À bientôt!';
+      btn.classList.add('confirmed-btn');
+      btn.disabled = true;
+    }
+  });
 
   btn.addEventListener('click', () => {
-    if (hasJoined) return;
-    hasJoined = true;
-    
-    const count = parseInt(countEl.textContent) + 1;
-    countEl.textContent = count;
-    
-    const name = document.createElement('span');
-    name.className = 'rsvp-name';
-    name.textContent = '🇦🇺 אורן';
-    list.appendChild(name);
-    
+    if (myName) return;
+    // Ask for name
+    const input = prompt('מה השם שלך? / Quel est ton prénom?', '');
+    if (!input || !input.trim()) return;
+    myName = input.trim();
+    localStorage.setItem(storageKey, myName);
+    // Save to Firebase
+    push(rsvpRef, {
+      name: myName,
+      flag: '🎉',
+      timestamp: Date.now()
+    });
     btn.textContent = '✅ נרשמת! À bientôt!';
     btn.classList.add('confirmed-btn');
     btn.disabled = true;
-    
-    // Celebrate!
     createConfetti();
   });
 }
@@ -408,6 +452,11 @@ function initScrollReveal() {
   });
 }
 
+// ── VISIT COUNTER (Firebase) ──
+function trackVisit() {
+  push(visitsRef, { ts: Date.now(), ua: navigator.language });
+}
+
 // ── INIT ALL ──
 document.addEventListener('DOMContentLoaded', () => {
   initNavbar();
@@ -418,14 +467,11 @@ document.addEventListener('DOMContentLoaded', () => {
   initTreeNodes();
   initRSVP();
   initMap();
-  
-  // Delay scroll reveal slightly
   setTimeout(initScrollReveal, 100);
-  
+  trackVisit();
   console.log(`
   🕊️ משפחת אוזן-דמרי | La Famille Uzan-Demri
   ═══════════════════════════════════════════
-  Loaded with ❤️ | נטען באהבה
-  Photos: ${PHOTOS.length} | Members: 60+ | Countries: 5
+  🔥 Firebase LIVE | Photos: ${PHOTOS.length} | Members: 60+
   `);
 });
